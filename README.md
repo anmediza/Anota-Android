@@ -6,6 +6,8 @@ Anotador gratuito, sin publicidad y sin registro. Guardá partidas en tu celular
 
 Si ya descargaste esta versión desde GitHub, no hace falta volver a instalarla. Si usaste una versión de prueba anterior a la publicación en GitHub, conservá esa instalación para consultar sus partidas.
 
+[Ver las mejoras previstas para Anotá 1.5](ROADMAP-1.5.md)
+
 ## Siete juegos
 
 Truco, Generala, 10.000, Chinchón, Escoba del 15, Tute individual y UNO.
