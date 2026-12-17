@@ -1,10 +1,10 @@
-# Anotá · Android
+# Anotá 1.4.1
 
 Anotador gratuito, sin publicidad y sin registro. Guardá partidas en tu celular, consultá las reglas y retomá el juego cuando quieras.
 
-**[Descargar la beta 1.4.1 para Android ARM64](https://github.com/anmediza/Anota-Android/raw/refs/tags/v1.4.1-beta/Anota-1.4.1-beta.apk)**
+**[Descargar Anotá 1.4.1 para Android](https://github.com/anmediza/Anota-Android/raw/refs/tags/v1.4.1/Anota-1.4.1.apk)**
 
-La beta se instala por separado de las pruebas anteriores. Ambas aplicaciones se llaman Anotá y cada una guarda su propio historial. No desinstales la anterior si querés conservar sus partidas.
+Si ya descargaste esta versión desde GitHub, no hace falta volver a instalarla. Si usaste una versión de prueba anterior a la publicación en GitHub, conservá esa instalación para consultar sus partidas.
 
 ## Siete juegos
 
