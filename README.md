@@ -1,18 +1,18 @@
-# Anotá 1.4.1
+# Anotá 1.5
 
 Anotador gratuito, sin publicidad y sin registro. Guardá partidas en tu celular, consultá las reglas y retomá el juego cuando quieras.
 
-**[Descargar Anotá 1.4.1 para Android](https://github.com/anmediza/Anota-Android/raw/refs/tags/v1.4.1/Anota-1.4.1.apk)**
+**[Descargar Anotá 1.5 para Android](https://github.com/anmediza/Anota-Android/raw/refs/tags/v1.5/Anota-1.5.apk)**
 
-Si ya descargaste esta versión desde GitHub, no hace falta volver a instalarla. Si usaste una versión de prueba anterior a la publicación en GitHub, conservá esa instalación para consultar sus partidas.
+Si tenés la 1.4.1 de GitHub, instalá la actualización sin desinstalar la anterior. Las partidas de UNO que ya empezaste conservan su forma de puntuar.
 
-[Ver las mejoras previstas para Anotá 1.5](ROADMAP-1.5.md)
+[Ver las mejoras de Anotá 1.5](ROADMAP-1.5.md)
 
 ## Siete juegos
 
 Truco, Generala, 10.000, Chinchón, Escoba del 15, Tute individual y UNO.
 
-<img src="capturas/actual0inicio.png" width="210" alt="Inicio"> <img src="capturas/actual0game.png" width="210" alt="Truco"> <img src="capturas/design1.png" width="210" alt="Generala"> <img src="capturas/design3.png" width="210" alt="10.000">
+<img src="capturas/uno150.png" width="210" alt="Totales de UNO"> <img src="capturas/ronda150.png" width="210" alt="Carga de ronda"> <img src="capturas/truco150.png" width="210" alt="Truco"> <img src="capturas/chinchon150.png" width="210" alt="Chinchón">
 
 ## Cómo participar
 
