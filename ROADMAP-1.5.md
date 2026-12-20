@@ -42,3 +42,25 @@ Estas reglas se aplicarán a Truco, Generala, UNO, 10.000, Chinchón, Escoba del
 | Sol | 110 | En blanco | **110** |
 
 Al guardar, Ana queda eliminada por alcanzar el límite. Leo y Sol siguen jugando. La ronda queda visible en el anotador y la partida todavía no entra en el historial general.
+
+## Truco
+
+- [ ] Permitir restar puntos a cualquiera de los dos equipos desde el marcador en las vistas Tradicional, Numérico y Mixto.
+
+## Chinchón
+
+- [ ] Permitir corregir una anotación directamente en la tabla de rondas y recalcular los totales.
+- [ ] Mostrar a quién le toca repartir y actualizar el turno al pasar a la siguiente ronda.
+- [ ] Quitar «Detalle de jugadas» porque la tabla ya muestra las anotaciones de cada ronda.
+
+### Cierre o corte
+
+- [ ] Quitar la opción «Cierre con comodín (−25)».
+- [ ] Permitir elegir en cada ronda cómo puntúa quien corta. Así, cada grupo puede jugar con o sin el descuento de 10 puntos.
+
+| Opción | Puntos para quien corta |
+| --- | ---: |
+| Cierre normal | 0 |
+| Sin cartas sueltas | −10 |
+
+Si el grupo juega sin descuento, puede elegir «Cierre normal» incluso cuando quien corta se queda sin cartas sueltas.
