@@ -1,19 +1,9 @@
-# Anotá 1.5
+# Anotá 1.6 beta
 
-Anotador gratuito, sin publicidad y sin registro. Guardá partidas en tu celular, consultá las reglas y retomá el juego cuando quieras.
+**[Descargar Anotá 1.6 beta para Android](https://github.com/anmediza/Anota-Android/raw/refs/tags/v1.6-beta/Anota-1.6-beta.apk)**
 
-**[Descargar Anotá 1.5 para Android](https://github.com/anmediza/Anota-Android/raw/refs/tags/v1.5/Anota-1.5.apk)**
+Esta versión de prueba incorpora La Trula, con configuración de mazos y rondas, predicciones, rotación del reparto y puntaje automático.
 
-Si tenés la 1.4.1 de GitHub, instalá la actualización sin desinstalar la anterior. Las partidas de UNO que ya empezaste conservan su forma de puntuar.
+**Antes de instalar** tené en cuenta que Android actualizará la 1.5 en el mismo celular. Volver a la versión anterior puede requerir desinstalar la app y perder las partidas locales. Para conservar la 1.5 instalada, probá la beta en otro dispositivo.
 
-[Ver las mejoras de Anotá 1.5](ROADMAP-1.5.md)
-
-## Siete juegos
-
-Truco, Generala, 10.000, Chinchón, Escoba del 15, Tute individual y UNO.
-
-<img src="capturas/uno150.png" width="210" alt="Totales de UNO"> <img src="capturas/ronda150.png" width="210" alt="Carga de ronda"> <img src="capturas/truco150.png" width="210" alt="Truco"> <img src="capturas/chinchon150.png" width="210" alt="Chinchón">
-
-## Cómo participar
-
-Probá una partida, cerrá la aplicación y volvé a abrirla para revisar el marcador. Para [informar un problema o sugerir una mejora](https://github.com/anmediza/Anota-Android/issues/new), indicá el juego, la versión de Android, qué hiciste y qué resultado esperabas. Los comentarios son públicos. Evitá incluir datos personales.
+[Ver la versión estable 1.5](https://github.com/anmediza/Anota-Android/releases/tag/v1.5)
